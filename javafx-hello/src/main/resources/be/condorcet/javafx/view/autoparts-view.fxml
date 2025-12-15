@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="be.condorcet.javafx.view.ProductController"
+            prefWidth="800" prefHeight="500">
+
+    <top>
+        <Label text="Catalogue AutoParts" style="-fx-font-size: 20px; -fx-font-weight: bold;" 
+               BorderPane.alignment="CENTER">
+            <padding><Insets top="10" bottom="10"/></padding>
+        </Label>
+    </top>
+
+    <center>
+        <ListView fx:id="productListView" />
+    </center>
+
+    <right>
+        <VBox spacing="15" style="-fx-padding: 20; -fx-background-color: #f4f4f4; -fx-border-color: #ddd;">
+            <Label text="Passer commande" style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #333;"/>
+            
+            <Separator />
+
+            <Label text="Produit sélectionné :"/>
+            <TextField fx:id="nameField" editable="false" style="-fx-background-color: #e0e0e0;"/>
+            
+            <Label text="Stock disponible :"/>
+            <TextField fx:id="stockField" editable="false" style="-fx-background-color: #e0e0e0;"/>
+
+            <Label text="Prix unitaire :"/>
+            <TextField fx:id="priceField" editable="false" style="-fx-background-color: #e0e0e0;"/>
+            
+            <Separator />
+
+            <Label text="Quantité à commander :" style="-fx-font-weight: bold;"/>
+            <TextField fx:id="quantityField" promptText="Ex: 2" />
+
+            <Button text="COMMANDER" onAction="#onOrder" 
+                    style="-fx-background-color: #28a745; -fx-text-fill: white; -fx-font-weight: bold; -fx-cursor: hand;" 
+                    maxWidth="Infinity"/>
+            
+            <Button text="Actualiser le stock" onAction="#onRefresh" maxWidth="Infinity"/>
+        </VBox>
+    </right>
+
+    <bottom>
+        <Label fx:id="messageLabel" text="Prêt." style="-fx-padding: 10; -fx-text-fill: grey;"/>
+    </bottom>
+
+</BorderPane>

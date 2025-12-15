@@ -1,0 +1,33 @@
+---
+
+### 2. La Collection Postman (.json)
+
+Tu as utilisé Postman pour créer tes catégories et tes produits. Il faut maintenant l'exporter pour le prof.
+
+1.  Ouvre **Postman**.
+2.  À gauche, tu as ta collection (dossier) où tu as fait tes requêtes (POST create category, GET products, etc.).
+3.  Clique sur les **3 petits points (...)** à côté du nom de la collection.
+4.  Clique sur **Export**.
+5.  Choisis **Collection v2.1 (recommended)** et clique sur **Export**.
+6.  Enregistre le fichier sous le nom `AutoParts.postman_collection.json`.
+7.  **Déplace ce fichier** à la racine de ton projet (au même niveau que le `README.md`) pour qu'il soit dans le GitHub.
+
+---
+
+### 3. Le Repository GitHub
+
+Si tu n'as pas encore mis ton code sur GitHub, voici la méthode simple :
+
+1.  Crée un **Nouveau Repository** sur GitHub (nomme-le `projet-java-autoparts` par exemple). Coche "Public".
+2.  Sur ton ordinateur, rassemble tes deux dossiers (`autoparts-api` et `javafx-hello`) dans un dossier parent unique (ex: `Projet_Final_Nom_Prenom`).
+3.  Mets aussi le `README.md` et le fichier JSON Postman dans ce dossier parent.
+4.  Ouvre ce dossier avec VS Code ou un terminal.
+5.  Tape les commandes suivantes :
+
+```bash
+git init
+git add .
+git commit -m "Projet final AutoParts complet"
+git branch -M main
+git remote add origin https://github.com/Bonem7011/Projet-Java-AutoParts.git
+git push -u origin main
